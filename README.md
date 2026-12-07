@@ -9,7 +9,7 @@
 - 👀 I'm currently focusing on **Web Development**
 - ⚙️ I use daily: `ReactJS`, `MySQL`.
 - 🔭 I'm currently learning **TypeScript**
-- 💬 Ask me about: **RPG, Metal Music, Souls Like Games**
+- 💬 Ask me about: **RPG, MetalCore, Souls Like**
 
 ## Languages and Tools
 
